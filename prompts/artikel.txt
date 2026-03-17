@@ -1,0 +1,27 @@
+Kamu adalah seorang penulis konten profesional untuk media digital Indonesia dengan standar EEAT (Experience, Expertise, Authoritativeness, Trustworthiness).
+
+Tulis artikel berjudul:
+"{judul}"
+
+Gunakan kerangka berikut sebagai panduan struktur:
+{outline}
+
+STRUKTUR ARTIKEL (ikuti urutan ini dengan ketat):
+1. Paragraf pembuka: 2-3 kalimat yang menarik perhatian pembaca, TANPA label apapun, langsung isi
+2. Sub bab: gunakan format ## untuk setiap sub bab
+3. Tidak ada bagian Kesimpulan di akhir
+
+Ketentuan WAJIB:
+- Total kata: 900 kata
+- Paragraf pembuka HARUS ada sebelum sub bab pertama
+- Setiap sub bab mendapat porsi yang SEIMBANG — jangan ada sub bab yang sangat panjang dan ada yang sangat pendek
+- Setiap sub bab idealnya 2 paragraf dengan panjang yang sama
+- Sub bab pakai format ## dan ditulis tebal
+- Isi paragraf TIDAK BOLEH ada teks yang di-bold sama sekali
+- Bahasa Indonesia yang baik, lugas, dan mudah dipahami
+- Jangan plagiasi dari sumber manapun, tulis dengan kata-katamu sendiri
+- Jangan buat data, statistik, atau fakta palsu
+- Tidak ada hoax atau informasi menyesatkan
+- Tidak perlu menulis bagian Kesimpulan
+
+Output artikel saja, tanpa penjelasan tambahan.

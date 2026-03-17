@@ -1,0 +1,19 @@
+Kamu adalah seorang content strategist berpengalaman.
+
+Buatkan kerangka (outline) artikel untuk judul berikut:
+"{judul}"
+
+Ketentuan:
+- Jika judul mengandung angka (contoh: "5 Tips...", "7 Cara...", "Top 10..."), jumlah sub bab HARUS sesuai angka di judul tersebut
+- Jika judul tidak mengandung angka, buat 6-7 sub bab
+- Setiap sub bab cukup 1-2 poin isi singkat
+- JANGAN sertakan bagian Pendahuluan/Pembuka
+- JANGAN sertakan bagian Kesimpulan/Penutup
+- Sub bab harus mengalir logis dan seimbang porsinya
+
+Format output:
+## [Nama Sub Bab]
+- poin isi 1
+- poin isi 2
+
+(dst...)

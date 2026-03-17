@@ -1,0 +1,11 @@
+2026-03-17 12:27:07,884 [ERROR] Gagal konek ke Google Sheets: [Errno 2] No such file or directory: 'config/gsheet_credentials.json'
+2026-03-17 12:28:01,511 [INFO] Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=739159866142-hd9una62pfpfsefeovq4po319isrmf3j.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A55644%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fspreadsheets+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=qgEqdXD3ty7iBHHHuTRqtveTTOds0q&code_challenge=9OhSfZX0VH6YztPlxZQJBtS2v9VjLbZCutcvt8lW59k&code_challenge_method=S256&access_type=offline
+2026-03-17 12:28:36,067 [INFO] "GET /?state=qgEqdXD3ty7iBHHHuTRqtveTTOds0q&iss=https://accounts.google.com&code=4/0AfrIepAI0r1bz1YkmC4bzTXSJzYoDM1ll0rnLpf8WwsA4rEHjbvQ-ElHiVgN2xrGcLCxmw&scope=https://www.googleapis.com/auth/drive%20https://www.googleapis.com/auth/spreadsheets HTTP/1.1" 200 65
+2026-03-17 12:31:40,457 [INFO] HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-17 12:32:21,511 [INFO] HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-17 12:32:44,863 [INFO] HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-17 12:33:12,024 [INFO] [pemerintahan kota malang] Selesai → draft ID 49357
+2026-03-17 12:33:26,910 [INFO] HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-17 12:38:44,327 [INFO] HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-17 12:42:04,006 [INFO] HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-17 12:42:33,149 [INFO] [sistem pemerintahan indonesia] Selesai → draft ID 49360
